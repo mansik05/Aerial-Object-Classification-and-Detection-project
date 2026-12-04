@@ -1,0 +1,36 @@
+{
+  "classification": {
+    "train": {
+      "bird": 1414,
+      "drone": 1248
+    },
+    "valid": {
+      "bird": 217,
+      "drone": 225
+    },
+    "test": {
+      "bird": 121,
+      "drone": 94
+    }
+  },
+  "object_detection": {
+    "train": {
+      "images": 2728,
+      "labels": 2728
+    },
+    "valid": {
+      "images": 448,
+      "labels": 448
+    },
+    "test": {
+      "images": 224,
+      "labels": 224
+    },
+    "class_mapping": {
+      "0": "bird",
+      "1": "drone"
+    },
+    "annotation_validation": "No malformed rows; all image/label filename pairs matched."
+  },
+  "note": "Detection archive counts differ from assignment brief; see README.md."
+}

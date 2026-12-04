@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Best CV Macro F1,Best C
+MobileNetV2 features + tuned Logistic Regression,0.9767441860465116,0.9769522298607438,0.975778090381572,0.9763429501991594,0.9939682189864173,0.01

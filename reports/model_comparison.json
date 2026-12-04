@@ -1,0 +1,29 @@
+[
+    {
+        "model": "custom_cnn_best.keras",
+        "input_resolution": "224x224",
+        "accuracy": 0.5627906976744186,
+        "precision_macro": 0.2813953488372093,
+        "recall_macro": 0.5,
+        "f1_macro": 0.3601190476190476,
+        "test_inference_seconds": 3.2726212999550626
+    },
+    {
+        "model": "custom_cnn_v2_best.keras",
+        "input_resolution": "128x128",
+        "accuracy": 0.8093023255813954,
+        "precision_macro": 0.8223519197376037,
+        "recall_macro": 0.7937840689291367,
+        "f1_macro": 0.7992987409211993,
+        "test_inference_seconds": 0.6830365000059828
+    },
+    {
+        "model": "mobilenetv2_best.keras",
+        "input_resolution": "128x128",
+        "accuracy": 0.9813953488372092,
+        "precision_macro": 0.9810972393177422,
+        "recall_macro": 0.9810972393177422,
+        "f1_macro": 0.9810972393177422,
+        "test_inference_seconds": 3.5020838000345975
+    }
+]

@@ -1,0 +1,27 @@
+﻿{
+    "model":  "YOLOv8n",
+    "dataset_split":  "test",
+    "test_images":  224,
+    "annotated_instances":  273,
+    "image_size":  320,
+    "epochs":  5,
+    "precision":  0.8199,
+    "recall":  0.7662,
+    "map50":  0.8087,
+    "map50_95":  0.5229,
+    "inference_ms_per_image":  31.7,
+    "class_metrics":  {
+                          "drone":  {
+                                        "map50":  0.8842,
+                                        "recall":  0.875,
+                                        "precision":  0.8447,
+                                        "map50_95":  0.5448
+                                    },
+                          "bird":  {
+                                       "map50":  0.7332,
+                                       "recall":  0.6574,
+                                       "precision":  0.795,
+                                       "map50_95":  0.5009
+                                   }
+                      }
+}
