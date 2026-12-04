@@ -1,0 +1,10 @@
+# Dataset layout verified from the supplied archives.
+path: ../data/detection
+train: train/images
+val: valid/images
+test: test/images
+
+# Verified by inspecting labeled samples: class 0 = bird, class 1 = drone.
+names:
+  0: bird
+  1: drone
